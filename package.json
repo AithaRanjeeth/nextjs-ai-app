@@ -13,6 +13,7 @@
     "@ai-sdk/openai": "^4.0.125",
     "@ai-sdk/react": "^4.0.188",
     "@imagekit/next": "^2.1.6",
+    "@modelcontextprotocol/sdk": "^1.32.2",
     "ai": "^7.0.183",
     "imagekit": "^6.0.0",
     "next": "16.4.6",
